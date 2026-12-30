@@ -5,7 +5,7 @@
     "../src/app.ts"
   ],
   "sourcesContent": [
-    "// synthetic build reference: CL1_L0CC84CFE_SOURCE_PUBLIC_PROTECTED_BUILD_SOURCE_MAP.a_C7KBRNEE4Y2EDY7L\nexport const formatCents = (n: number) => (n / 100).toFixed(2);\n"
+    "// synthetic build reference: CL1_L0CC84CFE_SOURCE_PUBLIC_PROTECTED_BUILD_SOURCE_MAP.b_HMX2VTQDZ2T3TOBE\nexport const formatCents = (n: number) => (n / 100).toFixed(2);\n"
   ],
   "names": [],
   "mappings": "AAAA"
